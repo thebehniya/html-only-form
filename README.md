@@ -25,6 +25,11 @@ This project was built as part of my HTML learning journey and is intended to sh
 
 You can open the `index.html` file directly in your browser to view the form.
 
+## 🤝 Feedback
+
+I would really appreciate any feedback or suggestions for improving this project.
+Feel free to open an issue or leave a comment!
+
 ## ✍️ Author
 
 Created by TheBehniya
