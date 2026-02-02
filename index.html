@@ -34,7 +34,7 @@
               required
               placeholder="example@gmail.com"
             /><br /><br />
-            <label for="password">password:</label>
+            <label for="password">Password:</label>
             <input
               type="password"
               id="password"
@@ -75,7 +75,7 @@
 
             <label for="technology">
               <input
-                type="radio"
+                type="checkbox"
                 id="technology"
                 name="interests"
                 value="technology"
@@ -84,18 +84,18 @@
             </label>
             <label for="sports">
               <input
-                type="radio"
+                type="checkbox"
                 id="sports"
                 name="interests"
                 value="sports"
               />Sports
             </label>
             <label for="art">
-              <input type="radio" id="art" name="interests" value="art" />Art
+              <input type="checkbox" id="art" name="interests" value="art" />Art
             </label>
             <label for="business">
               <input
-                type="radio"
+                type="checkbox"
                 id="business"
                 name="interests"
                 value="business"
@@ -121,13 +121,20 @@
           <label for="comments">Comments:</label>
           <textarea name="comments" id="comments" placeholder="Enter any additional comments here..." cols="50" rows="8"></textarea>
             <br /><br />
-            <label for="agree"></label>
+            <label for="agree">
               <input type="checkbox" id="agree" name="agree" required />
               I agree to the terms and conditions
               <button type="submit">Submit</button>
               <button type="reset">Reset</button>
+              </label>
         </fieldset>
       </form>
     </main>
+    <footer>
+  <p>
+    © 2026 The Behniya — HTML Form Practice Project
+  </p>
+</footer>
+
   </body>
 </html>
