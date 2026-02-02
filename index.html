@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Html Form</title>
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to My Website</h1>
+    </header>
+    <main>
+      <h2>
+        We would appreciate it if you could carefully fill out the form below.
+      </h2>
+      <form action="https://example.com/register" method="post">
+        <fieldset>
+          <fieldset>
+            <legend>Personal Information</legend>
+            <br />
+            <label for="full-name">Full Name:</label>
+            <input
+              type="text"
+              id="full-name"
+              name="full-name"
+              required
+              placeholder="John Doe"
+            /><br /><br />
+            <label for="email">Email Address:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="example@gmail.com"
+            /><br /><br />
+            <label for="password">password:</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              required
+              placeholder="Enter your password"
+            />
+            <br /><br />
+            <label for="tel">Phone Number:</label>
+            <input
+              type="tel"
+              id="tel"
+              name="tel"
+              placeholder="123-456-7890"
+            /><br /><br />
+            <label for="date">Date of Birth:</label>
+            <input type="date" id="date" name="date" />
+          </fieldset>
+          <br />
+          <fieldset>
+            <legend>Gender</legend>
+            <br />
+            <label for="male">
+              <input type="radio" id="male" name="gender" value="male" /> Male
+            </label>
+            <label for="female">
+              <input type="radio" id="female" name="gender" value="female" />
+              Female
+            </label>
+            <label for="other">
+              <input type="radio" id="other" name="gender" value="other" />
+              Prefer not to say
+            </label>
+          </fieldset>
+          <fieldset>
+            <legend>Interests</legend>
+            <br />
+
+            <label for="technology">
+              <input
+                type="radio"
+                id="technology"
+                name="interests"
+                value="technology"
+              />
+              Technology
+            </label>
+            <label for="sports">
+              <input
+                type="radio"
+                id="sports"
+                name="interests"
+                value="sports"
+              />Sports
+            </label>
+            <label for="art">
+              <input type="radio" id="art" name="interests" value="art" />Art
+            </label>
+            <label for="business">
+              <input
+                type="radio"
+                id="business"
+                name="interests"
+                value="business"
+              />Business
+            </label>
+          </fieldset>
+          <fieldset>
+            <legend>Country</legend>
+            <br />
+            <label for="country">Select your country:</label>
+            <select id="country" name="country" required>
+              <option value="">--Please choose an option--</option>
+              <option value="usa">United States</option>
+              <option value="canada">Canada</option>
+              <option value="uk">United Kingdom</option>
+              <option value="australia">Others</option>
+            </select>
+            <br /><br />
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city" placeholder="City" />
+          </fieldset>
+          <br>
+          <label for="comments">Comments:</label>
+          <textarea name="comments" id="comments" placeholder="Enter any additional comments here..." cols="50" rows="8"></textarea>
+            <br /><br />
+            <label for="agree"></label>
+              <input type="checkbox" id="agree" name="agree" required />
+              I agree to the terms and conditions
+              <button type="submit">Submit</button>
+              <button type="reset">Reset</button>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>
